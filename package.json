@@ -1,0 +1,10 @@
+{
+  "name": "cgi-code-map",
+  "version": "1.0.0",
+  "description": "Index a legacy Perl CGI codebase: every sub and function, URL route and database table use, in three grep-friendly files",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": { "cgimap": "cgimap.js" },
+  "scripts": { "test": "node --test tests/scan.test.js" },
+  "engines": { "node": ">=20" }
+}
